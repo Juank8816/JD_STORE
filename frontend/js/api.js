@@ -1,0 +1,2 @@
+export async function getProducts(){const r=await fetch('/api/products');if(!r.ok)throw Error('No se pudo cargar el catálogo');return r.json();}
+export async function createOrder(data){const r=await fetch('/api/orders',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});const result=await r.json();if(!r.ok)throw Error(result.error||'No se pudo registrar');return result;}
