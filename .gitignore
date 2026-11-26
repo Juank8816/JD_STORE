@@ -1,1 +1,5 @@
-.venv/echo __pycache__/echo .envecho *.dbecho *.sqlite3echo *.sqliteecho .gitignoreechoecho *.zip
+.venv/
+__pycache__/
+*.pyc
+*.db
+.env
